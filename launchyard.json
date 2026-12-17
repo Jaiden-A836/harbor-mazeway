@@ -1,0 +1,92 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Harbor Mazeway",
+    "slug": "harbor-mazeway",
+    "genre": "maze",
+    "seed": 677490186,
+    "os_target": "windows",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "chasers",
+        "name": "Chasers",
+        "desc": "Ghosts that head straight for you"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "cruise",
+        "name": "Cruise Control",
+        "desc": "Keeps heading the same way and turns when the path opens"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "dot_clear",
+        "name": "Dot Clear",
+        "desc": "Eat every dot to reach the next maze",
+        "extra": {
+          "controls": "Arrow keys or W A S D to steer. Your hero keeps moving until it hits a wall.",
+          "intro": "Eat every dot and keep away from the ghosts. You have three lives."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "cartoon",
+        "name": "Cartoon",
+        "desc": "Round, friendly shapes with bold outlines",
+        "extra": {
+          "font": "\"Trebuchet MS\", \"Comic Sans MS\", \"Chalkboard SE\", sans-serif",
+          "frame": "solid",
+          "radius": "24px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_crt",
+        "name": "Amber CRT",
+        "desc": "Warm amber on near black, buzzing square-wave sound",
+        "extra": {
+          "accent": "#FFB000",
+          "bg": "#1A1200",
+          "danger": "#FF5A36",
+          "root": "110.0",
+          "scale": "0, 3, 5, 7, 10",
+          "tempo": "112",
+          "text": "#FFE8B0",
+          "wave": "Square"
+        }
+      }
+    },
+    "params": {
+      "hazards": 3,
+      "height": 17,
+      "hue_shift": -6,
+      "targets": 6,
+      "tick_ms": 145,
+      "tone_shift": 3,
+      "turn_limit": 659,
+      "width": 22
+    },
+    "description": "Harbor Mazeway is a maze chase with Cruise Control movement, Chasers as hazards and Dot Clear rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "adbb7859b4e500b05a71d3dbde0265c68366e5cbb7e50ad88276c9ef0ccbdefa",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "harbor_mazeway/__init__.py",
+    "harbor_mazeway/__main__.py",
+    "harbor_mazeway/base.py",
+    "harbor_mazeway/game.py",
+    "harbor_mazeway/audio.py",
+    "harbor_mazeway/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
